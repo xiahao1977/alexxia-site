@@ -55,10 +55,11 @@ a{color:var(--accent);text-decoration:none}
   border:1px solid color-mix(in srgb,var(--accent) 32%,var(--border));
   border-left:4px solid var(--accent);border-radius:14px;
   padding:20px 26px;margin:24px 0;text-align:center}
-.ci-box .ci-title{font-size:15px;font-weight:700;letter-spacing:3px;color:var(--accent);margin-bottom:12px}
+.ci-box .ci-title{font-size:21px;font-weight:700;letter-spacing:4px;color:var(--accent);margin-bottom:14px;text-indent:4px}
 .ci-box .ci-line{font-size:17px;line-height:1.95;color:var(--text)}
 @media(max-width:600px){
   .ci-box{padding:16px 14px}
+  .ci-box .ci-title{font-size:19px;letter-spacing:3px;text-indent:3px}
   .ci-box .ci-line{font-size:15.5px}
 }
 /* gallery */
