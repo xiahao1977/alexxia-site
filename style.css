@@ -2,11 +2,13 @@
   --bg:#f7f8fa; --card:#ffffff; --text:#1a1a1a; --muted:#6b7280;
   --accent:#2563eb; --accent2:#7c3aed; --border:#e5e7eb; --shadow:0 6px 24px rgba(0,0,0,.06);
   --nav-bg:rgba(255,255,255,.8);
+  --ci-bg:#eff6ff; --ci-border:#bfdbfe;
 }
 [data-theme="dark"]{
   --bg:#0e1116; --card:#171b22; --text:#e8eaed; --muted:#9aa3af;
   --accent:#60a5fa; --accent2:#a78bfa; --border:#262c36; --shadow:0 6px 24px rgba(0,0,0,.4);
   --nav-bg:rgba(20,24,31,.8);
+  --ci-bg:#132238; --ci-border:#2b4a75;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;
@@ -51,8 +53,8 @@ a{color:var(--accent);text-decoration:none}
 [data-theme="dark"] .ph{background:linear-gradient(135deg,#1e3a8a55,#6d28d955);color:#cbd5e1;border-color:#475569}
 .figure-cap{color:var(--muted);font-size:13px;text-align:center;margin-top:-12px;margin-bottom:22px}
 /* 词作彩框 */
-.ci-box{background:color-mix(in srgb,var(--accent) 8%,var(--card));
-  border:1px solid color-mix(in srgb,var(--accent) 32%,var(--border));
+.ci-box{background:var(--ci-bg);
+  border:1px solid var(--ci-border);
   border-left:4px solid var(--accent);border-radius:14px;
   padding:20px 26px;margin:24px 0;text-align:center}
 .ci-box .ci-title{font-size:21px;font-weight:700;letter-spacing:4px;color:var(--accent);margin-bottom:14px;text-indent:4px}
