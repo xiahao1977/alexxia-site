@@ -50,6 +50,17 @@ a{color:var(--accent);text-decoration:none}
   display:flex;align-items:center;justify-content:center;color:#475569;font-size:14px;border:1px dashed #94a3b8}
 [data-theme="dark"] .ph{background:linear-gradient(135deg,#1e3a8a55,#6d28d955);color:#cbd5e1;border-color:#475569}
 .figure-cap{color:var(--muted);font-size:13px;text-align:center;margin-top:-12px;margin-bottom:22px}
+/* 词作彩框 */
+.ci-box{background:color-mix(in srgb,var(--accent) 8%,var(--card));
+  border:1px solid color-mix(in srgb,var(--accent) 32%,var(--border));
+  border-left:4px solid var(--accent);border-radius:14px;
+  padding:20px 26px;margin:24px 0;text-align:center}
+.ci-box .ci-title{font-size:15px;font-weight:700;letter-spacing:3px;color:var(--accent);margin-bottom:12px}
+.ci-box .ci-line{font-size:17px;line-height:1.95;color:var(--text)}
+@media(max-width:600px){
+  .ci-box{padding:16px 14px}
+  .ci-box .ci-line{font-size:15.5px}
+}
 /* gallery */
 .gallery{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
 .photo{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:4/3;
